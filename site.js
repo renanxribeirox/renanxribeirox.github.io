@@ -128,7 +128,7 @@
       lv.src = src; if (lt) lt.textContent = title || '';
       lb.classList.add('open'); lv.play().catch(function () {});
     };
-    document.querySelectorAll('[data-reel]').forEach(function (b) { b.addEventListener('click', function () { window.abrirVideo('media/reel.mp4', 'Reel 2026'); }); });
+    document.querySelectorAll('[data-reel]').forEach(function (b) { b.addEventListener('click', function () { window.abrirVideo('media/reel.mp4', 'Showreel 2026'); }); });
     var close = function () { lb.classList.remove('open'); lv.pause(); lv.removeAttribute('src'); lv.load(); };
     lb.querySelector('.lb-close').addEventListener('click', close);
     lb.addEventListener('click', function (e) { if (e.target === lb) close(); });

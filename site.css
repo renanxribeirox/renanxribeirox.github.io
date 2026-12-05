@@ -211,7 +211,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 @media (max-width:600px){
   :root{--wrap:calc(100vw - 32px)}
   .bar-top nav{gap:14px}
-  .bar-top nav .opt,.bar-top .tc{display:none}
+  .bar-top .tc{display:none}
   .hero{padding-top:40px}
   .flow{grid-template-columns:1fr 1fr}
   .step,.step + .step{padding:14px 12px 18px 0;border-right:0}
@@ -440,3 +440,4 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .q-who .mono{font-size:11px}
 .q-link{font-size:11px;flex-basis:100%;padding-left:66px}
 @media (max-width:900px){.quote figcaption.q-by{flex-direction:row;flex-wrap:wrap}.q-link{padding-left:0}}
+.q-who{flex:1 1 200px;min-width:0}
