@@ -60,9 +60,9 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .viewer.preview .alt{opacity:1}
 .v-io{position:absolute;top:14px;width:16px;height:26px;border:2px solid rgba(255,255,255,.9);z-index:2}
 .v-io.in{left:14px;border-right:0}.v-io.out{right:14px;border-left:0}
-.v-label{position:absolute;left:40px;top:16px;z-index:2;color:#fff;background:rgba(0,0,0,.55);padding:6px 9px}
-.v-tc{position:absolute;right:14px;bottom:14px;z-index:2;color:#fff;background:#000;padding:6px 9px}
-.v-play{position:absolute;left:14px;bottom:14px;z-index:2;color:#fff;background:rgba(0,0,0,.55);padding:7px 11px;display:flex;gap:8px;align-items:center}
+.v-label{position:absolute;left:40px;top:14px;height:26px;box-sizing:border-box;display:flex;align-items:center;z-index:2;color:#fff;background:rgba(0,0,0,.55);padding:0 9px;line-height:1}
+.v-tc{position:absolute;right:14px;bottom:14px;height:30px;box-sizing:border-box;display:flex;align-items:center;z-index:2;color:#fff;background:#000;padding:0 9px;line-height:1}
+.v-play{position:absolute;left:14px;bottom:14px;height:30px;box-sizing:border-box;z-index:2;color:#fff;background:rgba(0,0,0,.55);padding:0 11px;display:flex;gap:8px;align-items:center;line-height:1}
 .v-play:hover{background:#000}
 
 /* Timeline (índice de projetos) */
@@ -441,3 +441,11 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .q-link{font-size:11px;flex-basis:100%;padding-left:66px}
 @media (max-width:900px){.quote figcaption.q-by{flex-direction:row;flex-wrap:wrap}.q-link{padding-left:0}}
 .q-who{flex:1 1 200px;min-width:0}
+/* cards verticais: duração embaixo do título e mais respiro */
+.bin-row:has(.item.tall){gap:26px}
+.item.tall .meta{grid-template-columns:1fr;gap:4px}
+.item.tall .meta .dur{text-align:left;color:var(--muted);font-size:12px}
+.item.tall .meta h3{font-size:16px}
+.item.tall .meta .role{font-size:14px}
+.meta .sub{line-height:1.5}
+@media (max-width:600px){.bin-row:has(.item.tall){gap:28px 12px}}
