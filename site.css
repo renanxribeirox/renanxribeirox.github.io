@@ -449,3 +449,10 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .item.tall .meta .role{font-size:14px}
 .meta .sub{line-height:1.5}
 @media (max-width:600px){.bin-row:has(.item.tall){gap:28px 12px}}
+
+/* Seletor de idioma PT | EN */
+.bar-top nav .lang{display:inline-flex;align-items:center;gap:7px;margin-left:4px}
+.bar-top nav .lang i{font-style:normal;opacity:.35}
+.bar-top nav .lang a{opacity:.45}
+.bar-top nav .lang a[aria-current]{opacity:1}
+.bar-top nav .lang a:hover{opacity:1}
