@@ -451,8 +451,14 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 @media (max-width:600px){.bin-row:has(.item.tall){gap:28px 12px}}
 
 /* Seletor de idioma PT | EN */
-.bar-top nav .lang{display:inline-flex;align-items:center;gap:7px;margin-left:4px}
-.bar-top nav .lang i{font-style:normal;opacity:.35}
-.bar-top nav .lang a{opacity:.45}
-.bar-top nav .lang a[aria-current]{opacity:1}
-.bar-top nav .lang a:hover{opacity:1}
+.bar-top nav .lang{display:inline-flex;align-items:stretch;margin-left:6px;border:1px solid var(--vhs);border-radius:3px;overflow:hidden;align-self:center}
+.bar-top nav .lang i{display:none}
+.bar-top nav .lang a{padding:3px 8px;color:var(--vhs);line-height:1.3;text-decoration:none}
+.bar-top nav .lang a+a{border-left:1px solid var(--vhs)}
+.bar-top nav .lang a[aria-current]{background:var(--vhs);color:#fff}
+.bar-top nav .lang a:not([aria-current]):hover{background:rgba(21,21,180,.1);text-decoration:none}
+
+/* contato: chamada antes do e-mail */
+#contato .avail{margin-top:8px;margin-bottom:28px}
+#contato .ask{font-size:12px;margin-bottom:-14px}
+#contato .ask::after{content:" ↓"}
